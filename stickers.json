@@ -2,113 +2,144 @@
   "version": 2,
   "categories": [
     {
-      "id": "daily",
-      "title": "दैनिक",
-      "title_en": "Daily",
-      "icon": "🙏",
-      "stickers": [
-        {
-          "id": "pranam",
-          "label": "प्रणाम",
-          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/daily/pranam.webp"
-        }
-      ]
+      "id": "haal_chaal",
+      "title": "हाल-चाल",
+      "title_en": "Check-in",
+      "icon": "👋",
+      "stickers": []
     },
     {
-      "id": "festival",
-      "title": "त्योहार",
-      "title_en": "Festival",
+      "id": "abhivadan",
+      "title": "अभिवादन",
+      "title_en": "Greetings",
+      "icon": "🙏",
+      "stickers": []
+    },
+    {
+      "id": "parv_tyohar",
+      "title": "पर्व-त्योहार",
+      "title_en": "Festivals",
       "icon": "🪔",
-      "stickers": [
-        {
-          "id": "chhath",
-          "label": "छठि",
-          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/festival/chhath.webp"
-        }
-      ]
+      "stickers": []
+    },
+    {
+      "id": "mithila_pratik",
+      "title": "मिथिला प्रतीक",
+      "title_en": "Mithila Symbols",
+      "icon": "🌿",
+      "stickers": []
+    },
+    {
+      "id": "mazaak",
+      "title": "मज़ाक",
+      "title_en": "Humor",
+      "icon": "😂",
+      "stickers": []
+    },
+    {
+      "id": "tamas",
+      "title": "तामस",
+      "title_en": "Anger",
+      "icon": "😤",
+      "stickers": []
     },
     {
       "id": "bhakti",
       "title": "भक्ति",
-      "title_en": "Bhakti",
+      "title_en": "Devotion",
       "icon": "🔱",
-      "stickers": [
-        {
-          "id": "mahadev",
-          "label": "हर हर महादेव",
-          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/mahadev.webp"
-        }
-      ]
-    },
-    {
-      "id": "funny",
-      "title": "मज़ाक",
-      "title_en": "Funny",
-      "icon": "😂",
-      "stickers": [
-        {
-          "id": "funny_1",
-          "label": "बढ़िया",
-          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/funny/funny_1.webp"
-        }
-      ]
-    },
-    {
-      "id": "wishes",
-      "title": "शुभकामना",
-      "title_en": "Wishes",
-      "icon": "🎉",
-      "stickers": [
-        {
-          "id": "suprabhat",
-          "label": "सुप्रभात",
-          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/wishes/suprabhat.webp"
-        },
-        {
-          "id": "janam_din",
-          "label": "जन्मदिनक शुभकामना",
-          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/wishes/janam_din.webp"
-        }
-      ]
+      "stickers": []
     },
     {
       "id": "phakra",
       "title": "फकरा",
-      "title_en": "Phakra",
+      "title_en": "Idioms & Sayings",
       "icon": "💬",
-      "stickers": [
-        {
-          "id": "phakra_1",
-          "label": "फकरा 1",
-          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/phakra/phakra_1.webp"
-        }
-      ]
+      "stickers": []
     },
     {
-      "id": "sanskriti",
-      "title": "संस्कृति",
-      "title_en": "Culture",
-      "icon": "🌿",
-      "stickers": [
-        {
-          "id": "paan",
-          "label": "मिथिलाक पान",
-          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/sanskriti/paan.webp"
-        }
-      ]
+      "id": "shubhkamna",
+      "title": "शुभकामना",
+      "title_en": "Wishes",
+      "icon": "🎉",
+      "stickers": []
+    },
+    {
+      "id": "prem",
+      "title": "प्रेम",
+      "title_en": "Love",
+      "icon": "❤️",
+      "stickers": []
     },
     {
       "id": "mithila_art",
       "title": "मिथिला आर्ट",
       "title_en": "Mithila Art",
       "icon": "🎨",
-      "stickers": [
-        {
-          "id": "kohbar",
-          "label": "कोहबर",
-          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/mithila_art/kohbar.webp"
-        }
-      ]
+      "stickers": []
+    },
+    {
+      "id": "agatti",
+      "title": "अगत्ती",
+      "title_en": "Mischief",
+      "icon": "😜",
+      "stickers": []
+    },
+    {
+      "id": "yaad",
+      "title": "याद",
+      "title_en": "Memories",
+      "icon": "🥺",
+      "stickers": []
+    },
+    {
+      "id": "hamar_shahar",
+      "title": "हमर शहर",
+      "title_en": "My City",
+      "icon": "📍",
+      "stickers": []
+    },
+    {
+      "id": "parihas",
+      "title": "परिहास",
+      "title_en": "Banter",
+      "icon": "🎶",
+      "stickers": []
+    },
+    {
+      "id": "kaniya_var",
+      "title": "कनिया-वर",
+      "title_en": "Bride & Groom",
+      "icon": "💍",
+      "stickers": []
+    },
+    {
+      "id": "chhot_bol",
+      "title": "छोट बोल",
+      "title_en": "Quick Phrases",
+      "icon": "⚡",
+      "stickers": []
+    },
+    {
+      "id": "tirhuta",
+      "title": "तिरहुता",
+      "title_en": "Tirhuta",
+      "icon": "✍️",
+      "stickers": []
+    },
+    {
+      "id": "bhaav",
+      "title": "भाव",
+      "title_en": "Reactions",
+      "icon": "😮",
+      "stickers": []
+    },
+    {
+      "id": "anya",
+      "title": "अन्य",
+      "title_en": "Other",
+      "icon": "📦",
+      "stickers": []
     }
   ]
 }
