@@ -412,7 +412,148 @@
       "title": "भक्ति",
       "title_en": "Devotion",
       "icon": "🔱",
-      "stickers": []
+      "stickers": [
+        {
+          "id": "bhakti_bajrang",
+          "label": "जय बजरंगबली",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_bajrang.webp"
+        },
+        {
+          "id": "bhakti_bam_bhole",
+          "label": "बम बम भोले",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_bam_bhole.webp"
+        },
+        {
+          "id": "bhakti_bhagwati",
+          "label": "जय भगवती",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_bhagwati.webp"
+        },
+        {
+          "id": "bhakti_bholenaath",
+          "label": "जय भोलेनाथ",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_bholenaath.webp"
+        },
+        {
+          "id": "bhakti_bol_bam",
+          "label": "बोल बम",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_bol_bam.webp"
+        },
+        {
+          "id": "bhakti_dharmraaj",
+          "label": "जय धर्मराज बाबा",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_dharmraaj.webp"
+        },
+        {
+          "id": "bhakti_ganesh",
+          "label": "जय गणेश",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_ganesh.webp"
+        },
+        {
+          "id": "bhakti_gosauni",
+          "label": "जय भगवती गोसाउनि",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_gosauni.webp"
+        },
+        {
+          "id": "bhakti_jagdambe",
+          "label": "जय माँ जगदम्बे",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_jagdambe.webp"
+        },
+        {
+          "id": "bhakti_jai_durge",
+          "label": "जय दुर्गे",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_jai_durge.webp"
+        },
+        {
+          "id": "bhakti_jai_hanuman",
+          "label": "जय हनुमान",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_jai_hanuman.webp"
+        },
+        {
+          "id": "bhakti_janaki",
+          "label": "जय जानकी",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_janaki.webp"
+        },
+        {
+          "id": "bhakti_kali_maa",
+          "label": "जय माँ काली",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_kali_maa.webp"
+        },
+        {
+          "id": "bhakti_kripa",
+          "label": "सभ पर कृपा बनल रहय",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_kripa.webp"
+        },
+        {
+          "id": "bhakti_krishna",
+          "label": "जय श्री कृष्णा",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_krishna.webp"
+        },
+        {
+          "id": "bhakti_mahadev",
+          "label": "हर हर महादेव",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_mahadev.webp"
+        },
+        {
+          "id": "bhakti_om_namah_shivay",
+          "label": "ऊँ नमः शिवाय",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_om_namah_shivay.webp"
+        },
+        {
+          "id": "bhakti_radhe_radhe",
+          "label": "राधे राधे",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_radhe_radhe.webp"
+        },
+        {
+          "id": "bhakti_raksha",
+          "label": "भगवती रक्षा करथि",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_raksha.webp"
+        },
+        {
+          "id": "bhakti_ram",
+          "label": "जय श्री राम",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_ram.webp"
+        },
+        {
+          "id": "bhakti_shree_hari",
+          "label": "जय श्री हरि",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_shree_hari.webp"
+        },
+        {
+          "id": "bhakti_shyama_mai",
+          "label": "जय श्यामा माई",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_shyama_mai.webp"
+        },
+        {
+          "id": "bhakti_sita_ram",
+          "label": "जय श्री सीताराम",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_sita_ram.webp"
+        },
+        {
+          "id": "bhakti_sokha_baba",
+          "label": "जय सोखा बाबा",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_sokha_baba.webp"
+        },
+        {
+          "id": "bhakti_ugna",
+          "label": "जय उगना महादेव",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_ugna.webp"
+        },
+        {
+          "id": "bhakti_ugrtara",
+          "label": "जय माँ उग्रतारा",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/bhakti_ugrtara.webp"
+        },
+        {
+          "id": "jay_mithila",
+          "label": "जय मिथिला",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/jay_mithila.webp"
+        },
+        {
+          "id": "mithila",
+          "label": "मिथिला",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/bhakti/mithila.webp"
+        }
+      ]
     },
     {
       "id": "phakra",
