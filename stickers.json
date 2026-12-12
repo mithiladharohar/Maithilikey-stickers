@@ -405,7 +405,98 @@
       "title": "तामस",
       "title_en": "Anger",
       "icon": "😤",
-      "stickers": []
+      "stickers": [
+        {
+          "id": "gussa",
+          "label": "गुस्सा",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/tamas/gussa.webp"
+        },
+        {
+          "id": "gussa2",
+          "label": "गुस्सा 2",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/tamas/gussa2.webp"
+        },
+        {
+          "id": "gussa3",
+          "label": "गुस्सा 3",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/tamas/gussa3.webp"
+        },
+        {
+          "id": "gussa4",
+          "label": "गुस्सा 4",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/tamas/gussa4.webp"
+        },
+        {
+          "id": "gussa5",
+          "label": "गुस्सा 5",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/tamas/gussa5.webp"
+        },
+        {
+          "id": "gussa6",
+          "label": "गुस्सा 6",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/tamas/gussa6.webp"
+        },
+        {
+          "id": "gussa7",
+          "label": "गुस्सा 7",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/tamas/gussa7.webp"
+        },
+        {
+          "id": "gussa8_png",
+          "label": "गुस्सा 8 (PNG)",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/tamas/gussa8.png"
+        },
+        {
+          "id": "gussa8",
+          "label": "गुस्सा 8",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/tamas/gussa8.webp"
+        },
+        {
+          "id": "gussa9",
+          "label": "गुस्सा 9",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/tamas/gussa9.webp"
+        },
+        {
+          "id": "gussa10",
+          "label": "गुस्सा 10",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/tamas/gussa10.webp"
+        },
+        {
+          "id": "gussa11",
+          "label": "गुस्सा 11",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/tamas/gussa11.webp"
+        },
+        {
+          "id": "gussa12",
+          "label": "गुस्सा 12",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/tamas/gussa12.webp"
+        },
+        {
+          "id": "gussa13",
+          "label": "गुस्सा 13",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/tamas/gussa13.webp"
+        },
+        {
+          "id": "tamas",
+          "label": "तामस",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/tamas/tamas.webp"
+        },
+        {
+          "id": "tamas1",
+          "label": "तामस 1",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/tamas/tamas1.webp"
+        },
+        {
+          "id": "tamas2",
+          "label": "तामस 2",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/tamas/tamas2.webp"
+        },
+        {
+          "id": "tamas3",
+          "label": "तामस 3",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/tamas/tamas3.webp"
+        }
+      ]
     },
     {
       "id": "bhakti",
