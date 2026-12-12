@@ -1,4 +1,3 @@
-
 {
   "version": 2,
   "categories": [
@@ -225,6 +224,159 @@
       "title": "अभिवादन",
       "title_en": "Greetings",
       "icon": "🙏",
+      "stickers": [
+        {
+          "id": "Sabke_prnam",
+          "label": "सभके प्रणाम",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/Sabke_prnam.webp"
+        },
+        {
+          "id": "aaramse_jaawoo",
+          "label": "आरामसँ जाऊ",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/aaramse_jaawoo.webp"
+        },
+        {
+          "id": "abhar",
+          "label": "आभार",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/abhar.webp"
+        },
+        {
+          "id": "abhinandan",
+          "label": "अभिनंदन",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/abhinandan.webp"
+        },
+        {
+          "id": "baat_hoyat",
+          "label": "बात होयत",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/baat_hoyat.webp"
+        },
+        {
+          "id": "bhent_hoyat",
+          "label": "भेंट होयत",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/bhent_hoyat.webp"
+        },
+        {
+          "id": "chinta_nai",
+          "label": "चिंता नै",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/chinta_nai.webp"
+        },
+        {
+          "id": "dhanyawad",
+          "label": "धन्यवाद",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/dhanyawad.webp"
+        },
+        {
+          "id": "dhanyawad_1",
+          "label": "धन्यवाद 1",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/dhanyawad_1.webp"
+        },
+        {
+          "id": "dhanyawad_2",
+          "label": "धन्यवाद 2",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/dhanyawad_2.webp"
+        },
+        {
+          "id": "dhayan_rakhab",
+          "label": "ध्यान राखब",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/dhayan_rakhab.webp"
+        },
+        {
+          "id": "dil_se_dhanyawad",
+          "label": "दिल सँ धन्यवाद",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/dil_se_dhanyawad.webp"
+        },
+        {
+          "id": "din_neek",
+          "label": "दिन नीक",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/din_neek.webp"
+        },
+        {
+          "id": "gor_laagay",
+          "label": "गोड़ लागय",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/gor_laagay.webp"
+        },
+        {
+          "id": "jai_mithila",
+          "label": "जय मिथिला",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/jai_mithila.webp"
+        },
+        {
+          "id": "kahiya_ebai",
+          "label": "कहिया एबै",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/kahiya_ebai.webp"
+        },
+        {
+          "id": "kalyan",
+          "label": "कल्याण",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/kalyan.webp"
+        },
+        {
+          "id": "khoob_khush",
+          "label": "खूब खुश",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/khoob_khush.webp"
+        },
+        {
+          "id": "khush_rahu",
+          "label": "खुश रहू",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/khush_rahu.webp"
+        },
+        {
+          "id": "khushi_bhel",
+          "label": "खुशी भेल",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/khushi_bhel.webp"
+        },
+        {
+          "id": "maaph",
+          "label": "माफ़",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/maaph.webp"
+        },
+        {
+          "id": "neek_rahu",
+          "label": "नीक रहू",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/neek_rahu.webp"
+        },
+        {
+          "id": "prnaam",
+          "label": "प्रणाम",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/prnaam.webp"
+        },
+        {
+          "id": "prnam",
+          "label": "प्रणाम 1",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/prnam.webp"
+        },
+        {
+          "id": "raksha_kart",
+          "label": "रक्षा करथि",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/raksha_kart.webp"
+        },
+        {
+          "id": "sadaa_khush",
+          "label": "सदा खुश",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/sadaa_khush.webp"
+        },
+        {
+          "id": "sawagat",
+          "label": "स्वागत",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/sawagat.webp"
+        },
+        {
+          "id": "subh_ratri",
+          "label": "शुभ रात्रि",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/subh_ratri.webp"
+        },
+        {
+          "id": "suprbhat",
+          "label": "सुप्रभात",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/abhivadan/suprbhat.webp"
+        }
+      ]
+    },
+    {
+      "id": "gif",
+      "title": "GIF",
+      "title_en": "GIFs",
+      "icon": "🎞️",
       "stickers": []
     },
     {
