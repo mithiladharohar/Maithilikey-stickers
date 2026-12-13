@@ -707,7 +707,163 @@
       "title": "कनिया-वर",
       "title_en": "Bride & Groom",
       "icon": "💍",
-      "stickers": []
+      "stickers": [
+        {
+          "id": "ahan_binu",
+          "label": "अहाँक बिनु किछु ने",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/ahan_binu.webp"
+        },
+        {
+          "id": "ahan_chhi_ham_chhi",
+          "label": "अहाँ छी तऽ हम छी",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/ahan_chhi_ham_chhi.webp"
+        },
+        {
+          "id": "ahan_jaan_chhi",
+          "label": "अहीं हमर जान छी",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/ahan_jaan_chhi.webp"
+        },
+        {
+          "id": "ahan_kahu",
+          "label": "अहाँ कहू, हम सब सुनब",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/ahan_kahu.webp"
+        },
+        {
+          "id": "ahinke_saath",
+          "label": "हमेशा अहींक साथ रहब",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/ahinke_saath.webp"
+        },
+        {
+          "id": "bad_neek",
+          "label": "बड़ नीक लगै छै हमर कनियाँ",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/bad_neek.webp"
+        },
+        {
+          "id": "ehan_kaniya",
+          "label": "एहन कनिया ककरा भेटत",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/ehan_kaniya.webp"
+        },
+        {
+          "id": "gaam_kahiya_ebai",
+          "label": "गाम कहिया एबै",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/gaam_kahiya_ebai.webp"
+        },
+        {
+          "id": "ghar_aabu",
+          "label": "घर आबू नऽ जल्दी",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/ghar_aabu.webp"
+        },
+        {
+          "id": "ham_sunab",
+          "label": "हम सब सुनब",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/ham_sunab.webp"
+        },
+        {
+          "id": "hamar_dulha",
+          "label": "यौ हमर दूल्हा",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/hamar_dulha.webp"
+        },
+        {
+          "id": "hamar_jaan",
+          "label": "अहाँ तऽ हमर जान छी",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/hamar_jaan.webp"
+        },
+        {
+          "id": "hamar_yaad",
+          "label": "हमर याद नै आबय यै",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/hamar_yaad.webp"
+        },
+        {
+          "id": "hamr_yaad",
+          "label": "हमर याद नै आबय यै!",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/hamr_yaad.webp"
+        },
+        {
+          "id": "hamrase_besi",
+          "label": "हमरा सँ बेसी के चाहत",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/hamrase_besi.webp"
+        },
+        {
+          "id": "kaniyan_ahan_bina",
+          "label": "अहाँ बिना नीक नै लगैए",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/kaniyan_ahan_bina.webp"
+        },
+        {
+          "id": "ki_chahi",
+          "label": "की चाही बाजु",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/ki_chahi.webp"
+        },
+        {
+          "id": "lalka_kurta",
+          "label": "ललका कुर्ता बड़ नीक लगै यै",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/lalka_kurta.webp"
+        },
+        {
+          "id": "muskan",
+          "label": "अहाँक मुस्कान हमर खुशी",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/muskan.webp"
+        },
+        {
+          "id": "najari_utar_di",
+          "label": "अहाँक नजरि उतारि दी",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/najari_utar_di.webp"
+        },
+        {
+          "id": "office_me",
+          "label": "ऑफिस मे छी एखन",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/office_me.webp"
+        },
+        {
+          "id": "pabain_me",
+          "label": "पाबैन मे नहि एबय",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/pabain_me.webp"
+        },
+        {
+          "id": "phone_karu",
+          "label": "फोन करू",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/phone_karu.webp"
+        },
+        {
+          "id": "rusal_kiya",
+          "label": "रूसल छियैकऽ की",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/rusal_kiya.webp"
+        },
+        {
+          "id": "sab_se_sundar",
+          "label": "सब सँ सुंदर अहीं छी",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/sab_se_sundar.webp"
+        },
+        {
+          "id": "svad",
+          "label": "अहाँक हाथक स्वाद सब सँ बेजोड़",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/svad.webp"
+        },
+        {
+          "id": "taams_chhoru",
+          "label": "तामस छोड़ू नऽ आब",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/taams_chhoru.webp"
+        },
+        {
+          "id": "theek_chhi",
+          "label": "ठीक छी ने",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/theek_chhi.webp"
+        },
+        {
+          "id": "var_kaniyan",
+          "label": "यै सजनी कमाल लागै छी",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/var_kaniyan.webp"
+        },
+        {
+          "id": "var_kaniyan1",
+          "label": "कनिया-वर 1",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/var_kaniyan1.webp"
+        },
+        {
+          "id": "var_kaniyan_sajni",
+          "label": "यौ सजना बबाल लागै छी",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/kaniya_var/var_kaniyan_sajni.webp"
+        }
+      ]
     },
     {
       "id": "chhot_bol",
