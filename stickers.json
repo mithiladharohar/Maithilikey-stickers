@@ -665,7 +665,128 @@
       "title": "प्रेम",
       "title_en": "Love",
       "icon": "❤️",
-      "stickers": []
+      "stickers": [
+        {
+          "id": "ahan_hamar_jaan",
+          "label": "अहाँ हमर जान छी!",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/ahan_hamar_jaan.webp"
+        },
+        {
+          "id": "ahan_hamar_jaan3",
+          "label": "अहाँ हमर जान छी",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/ahan_hamar_jaan3.webp"
+        },
+        {
+          "id": "dil",
+          "label": "हमर दिल",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/dil.webp"
+        },
+        {
+          "id": "dil2",
+          "label": "दिल",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/dil2.webp"
+        },
+        {
+          "id": "hamar_prem",
+          "label": "हम अहाँ से प्रेम करे छी!",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/hamar_prem.webp"
+        },
+        {
+          "id": "namar_prem",
+          "label": "हम अहाँ से प्रेम करे छी",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/namar_prem.webp"
+        },
+        {
+          "id": "heart",
+          "label": "प्रेम दिल",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/heart.webp"
+        },
+        {
+          "id": "i_love",
+          "label": "आई लव यू!",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/i_love.webp"
+        },
+        {
+          "id": "i_love1",
+          "label": "आई लव यू",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/i_love1.webp"
+        },
+        {
+          "id": "i_love2",
+          "label": "प्रेम इज़हार",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/i_love2.webp"
+        },
+        {
+          "id": "i_love_you",
+          "label": "I LOVE YOU!",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/i_love_you.webp"
+        },
+        {
+          "id": "kiss2",
+          "label": "किस",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/kiss2.webp"
+        },
+        {
+          "id": "miss_krai_chhi",
+          "label": "की अहाँ हमरा मिस करै छी?",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/miss_krai_chhi.webp"
+        },
+        {
+          "id": "miss_krai_chhi1",
+          "label": "की अहाँ हमरा मिस करै छी",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/miss_krai_chhi1.webp"
+        },
+        {
+          "id": "neend",
+          "label": "हमरा अहाँ बिना नींद नै आबय यै!",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/neend.webp"
+        },
+        {
+          "id": "neend_nahi",
+          "label": "हमरा अहाँ बिना नींद नै आबय यै",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/neend_nahi.webp"
+        },
+        {
+          "id": "prem2",
+          "label": "प्रेम",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/prem2.webp"
+        },
+        {
+          "id": "prem_2",
+          "label": "प्रेम 2",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/prem_2.webp"
+        },
+        {
+          "id": "pyar",
+          "label": "प्यार",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/pyar.webp"
+        },
+        {
+          "id": "rati_ke_phone4",
+          "label": "राती में फोन करब!",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/rati_ke_phone4.webp"
+        },
+        {
+          "id": "rati_me_phone",
+          "label": "राती में फोन करब",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/rati_me_phone.webp"
+        },
+        {
+          "id": "sab_kichh",
+          "label": "अहाँ हमर सब किछु छी!",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/sab_kichh.webp"
+        },
+        {
+          "id": "suti_gelau1",
+          "label": "सुति रहलहुँ की?",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/suti_gelau1.webp"
+        },
+        {
+          "id": "suti_gelaun",
+          "label": "सुति रहलहुँ की",
+          "url": "https://mithiladharohar.github.io/Maithilikey-stickers/stickers/prem/suti_gelaun.webp"
+        }
+      ]
     },
     {
       "id": "mithila_art",
